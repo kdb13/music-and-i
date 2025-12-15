@@ -1,0 +1,12 @@
+127.0.0.1 - - [15/Dec/2025 08:31:22] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:31:22] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:31:22] "GET /images/happy-music.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:31:22] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:32:10] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:32:10] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:32:10] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:32:10] "GET /images/happy-music.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:32:29] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:32:29] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:32:29] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2025 08:32:29] "GET /images/happy-music.jpg HTTP/1.1" 200 -
